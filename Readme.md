@@ -1,5 +1,5 @@
 ![LS](https://cdn.modrinth.com/data/5vV6tCDu/images/0ab34a46d9814be15d35213f5963814f865ed50d.png)
-
+Display URL [compute toy](https://compute.toys/view/3394)
 # 在 compute.toys 上手写一个 Minecraft：原理拆解
 
 > 对象：单文件 WGSL compute shader，64×16×64 体素世界，第一人称行走，可挖掘/放置。
